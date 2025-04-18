@@ -14,3 +14,5 @@
 - [Print](#print)
 - [Date](#date)
 - [Clock](#clock)
+- [Directory](#directory)
+- [Email](#email)
