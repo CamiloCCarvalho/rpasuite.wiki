@@ -13,7 +13,12 @@ Você pode fazer a importação de pelo menos duas formas diferentes.
 **[Quick Start](https://github.com/CamiloCCarvalho/rpasuite/wiki/Quick-Start)**
 : Forma rapida para começar a usar **rpa_suite**.
 
-**[Documentação dos Modulos](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**
+
+**[Usage Guide](https://github.com/CamiloCCarvalho/rpasuite/wiki/Quick-Start#usage-guide)**
+: Forma rapida para começar a usar **rpa_suite**.
+
+
+**[Documentation](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**
 : Ver todos módulos e exemplos de uso do **rpa_suite**.
 
 <br>
