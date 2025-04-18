@@ -9,14 +9,17 @@ Os componentes são divididos por categoria de atuação ou de funcionalidade. E
 Você pode fazer a importação de pelo menos duas formas diferentes.
 
 <hr>
+
+## Veja também
+
 <br>
 
-- **[Quick Start](https://github.com/CamiloCCarvalho/rpasuite/wiki/Quick-Start)**
+**[Quick Start](https://github.com/CamiloCCarvalho/rpasuite/wiki/Quick-Start)**
 : Forma rapida para começar a usar **rpa_suite**.
 
 <br>
 
-- **[Documentação dos Modulos](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**
+**[Documentação dos Modulos](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**
 : Ver todos módulos e exemplos de uso do **rpa_suite**.
 
 <br>
