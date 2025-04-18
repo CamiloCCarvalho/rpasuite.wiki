@@ -4,11 +4,11 @@
 
 # Quick Start
 - **[Instalation](https://github.com/CamiloCCarvalho/rpasuite/wiki/Quick-Start)**
-- [Usage Guide](#usage-guide)
-  - [Form 1](#form-1)
-  - [Form 2](#form-2)
-  - [Form 3](#form-3)
-  - [Form 4](#form-4)
+- **[Usage Guide](#usage-guide)**
+  - _[Form 1](#form-1)_
+  - _[Form 2](#form-2)_
+  - _[Form 3](#form-3)_
+  - _[Form 4](#form-4)_
 
 # Modules Guide
 - [Print](#print)
