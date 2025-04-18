@@ -11,3 +11,6 @@
 - [Form 4](#form-4)
 
 # Modules Guide
+- [Print](#print)
+- [Date](#date)
+- [Clock](#clock)
