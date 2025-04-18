@@ -1,5 +1,3 @@
-# Modules Guide
-
 ## Print
 
 **Print** é um submodulo do nosso conjunto.
