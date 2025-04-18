@@ -17,8 +17,3 @@ Você pode fazer a importação de pelo menos duas formas diferentes.
 : Ver todos módulos e exemplos de uso do **rpa_suite**.
 
 <br>
-
-## Usage Guide
-
-
-
