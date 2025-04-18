@@ -10,9 +10,10 @@
   - _[Form 3](#form-3)_
   - _[Form 4](#form-4)_
 
-# Modules Guide
-- [Print](#print)
-- [Date](#date)
-- [Clock](#clock)
-- [Directory](#directory)
-- [Email](#email)
+# Documentation
+- **[Modules](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**
+  - [Print](#print)
+  - [Date](#date)
+  - [Clock](#clock)
+  - [Directory](#directory)
+  - [Email](#email)
