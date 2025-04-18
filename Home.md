@@ -8,7 +8,7 @@ Com ferramentas que **aceleram o desenvolvimento**, reduzindo o tempo necessario
 Os componentes são divididos por categoria de atuação ou de funcionalidade. Estão organizados na subpasta *core*.
 Você pode fazer a importação de pelo menos duas formas diferentes.
 
-## Veja também
+## See
 
 **[Quick Start](https://github.com/CamiloCCarvalho/rpasuite/wiki/Quick-Start)**
 : Instalação e inicio com **rpa_suite**.
