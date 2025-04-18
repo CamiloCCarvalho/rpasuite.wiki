@@ -30,6 +30,8 @@ pip install rpa_suite
 <hr>
 <br>
 
+
+# Usage Guide
 ### Form 1:
 
 A variavel **rpa** esta disponivel já na importação do modulo com a maioria dos objetos instanciados.
