@@ -139,6 +139,7 @@ my_logger.log_start_run_debug(f'teste')
 <hr>
 <br>
 
-- **[Documentação dos Modulos](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**
+- **[Documentação dos Modulos](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**:
+
 Ver todos módulos e exemplos de uso.
 
