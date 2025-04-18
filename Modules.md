@@ -1,4 +1,4 @@
-## Print
+# Print
 
 **Print** é um submodulo do nosso conjunto.
 Este tem um caracteristica difernente dos demais.
@@ -97,7 +97,7 @@ rpa.info_print(string_text=f'All arguments explicts',
 
 <br>
 
-## Date
+# Date
 
 **Date** é um Objeto simples que tem por finalidade apenas acelerar a conversão de Data e Hora.
 Em muitos casos precisamos capturar Datas o que já é bem facil, no entando queremos pular a parte chata de ter que ficar formatando.
@@ -153,7 +153,7 @@ rpa.info_print(f'hour: {hour}:{minute}:{sec}')
 
 <br>
 
-## Clock
+# Clock
 
 **Clock** é um Objeto dedicado a fazer controle de execução.
 Por vezes precisamos que um bloco de código ou uma função inteira aguarde, execute e espere, ou até mesmo podemos usar como Schedule para um robo inteiro.
@@ -295,7 +295,7 @@ rpa.success_print(f'Run after: {time_await}')
 <br>
 
 
-## Directory
+# Directory
 
 **Directory** é um Objeto dedicado a manipulação de diretórios, criação de pastas, exclusão de pastas, e exclusão de conteudos dentro de pastas.
 
@@ -392,7 +392,7 @@ rpa.success_print(result_example2)
 >>> result_example2: {'success': True, 'path_deleted': '.\\docs\\mydir'}
 ```
 
-## Email
+# Email
 
 **Email** é um Objeto dedicado a emails, envio e manipulação, no entanto temos apenas formato SMPT implementado, *em breve vamos disponibilizar outros métodos*.
 
