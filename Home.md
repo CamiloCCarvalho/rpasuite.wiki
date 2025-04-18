@@ -19,6 +19,8 @@ Você pode fazer a importação de pelo menos duas formas diferentes.
 - **[Documentação dos Modulos](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**
 : Ver todos módulos e exemplos de uso do **rpa_suite**.
 
+<br>
+
 ## Usage Guide
 
 ### Form 1:
