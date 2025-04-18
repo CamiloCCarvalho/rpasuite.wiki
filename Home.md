@@ -8,8 +8,6 @@ Com ferramentas que **aceleram o desenvolvimento**, reduzindo o tempo necessario
 Os componentes são divididos por categoria de atuação ou de funcionalidade. Estão organizados na subpasta *core*.
 Você pode fazer a importação de pelo menos duas formas diferentes.
 
-<hr>
-
 ## Veja também
 
 **[Quick Start](https://github.com/CamiloCCarvalho/rpasuite/wiki/Quick-Start)**
@@ -111,6 +109,5 @@ my_logger.log_start_run_debug(f'teste')
 >>> DD.MM.YY.HH:MM DEBUG    teste
 ```
 
-<hr>
 <br>
 
