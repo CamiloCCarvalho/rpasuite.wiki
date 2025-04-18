@@ -140,5 +140,5 @@ my_logger.log_start_run_debug(f'teste')
 <br>
 
 - **[Documentação dos Modulos](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**
-: Ver todos módulos e exemplos de uso.
+: Ver todos módulos e exemplos de uso do **rpa_suite**.
 
