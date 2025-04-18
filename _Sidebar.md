@@ -12,8 +12,8 @@
 
 # Documentation
 - **[Modules](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**
-  - [Print](https://github.com/CamiloCCarvalho/rpasuite/wiki#form-1)
-  - [Date](#date)
-  - [Clock](#clock)
-  - [Directory](#directory)
-  - [Email](#email)
+  - [Print](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#print)
+  - [Date](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#date)
+  - [Clock](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#clock)
+  - [Directory](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#directory)
+  - [Email](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#email)
