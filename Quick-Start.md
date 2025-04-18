@@ -1,5 +1,8 @@
 # Instalation
 
+> **⚠️ Importante:**
+> Atualmente não estamos fazendo otimizações para versão na plataforma Linux, recomendamos o uso apenas na plataforma Windows (8.1 ou superior).
+
 
 Primeiramente certifique-se de ter instalado o Python, este passo é muito importante 😄
 
@@ -24,8 +27,6 @@ pip install rpa_suite
 > **⚠️ Lembrete:**
 > para o uso em ambientes virtuais lembre-se de ativar o seu ambiente no terminal onde pretende fazer instalações.
 
-> **⚠️ Importante:**
-> Atualmente não estamos fazendo otimizações para versão na plataforma Linux, recomendamos o uso apenas na plataforma Windows (8.1 ou superior).
 
 <hr>
 <br>
