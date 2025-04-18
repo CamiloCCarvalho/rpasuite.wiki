@@ -11,8 +11,13 @@ Você pode fazer a importação de pelo menos duas formas diferentes.
 <hr>
 <br>
 
+- **[Quick Start](https://github.com/CamiloCCarvalho/rpasuite/wiki/Quick-Start)**
+: Forma rapida para começar a usar **rpa_suite**.
 
+<br>
 
+- **[Documentação dos Modulos](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**
+: Ver todos módulos e exemplos de uso do **rpa_suite**.
 
 ## Usage Guide
 
@@ -107,12 +112,4 @@ my_logger.log_start_run_debug(f'teste')
 
 <hr>
 <br>
-
-- **[Quick Start](https://github.com/CamiloCCarvalho/rpasuite/wiki/Quick-Start)**
-: Forma rapida para começar a usar **rpa_suite**.
-
-<br>
-
-- **[Documentação dos Modulos](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**
-: Ver todos módulos e exemplos de uso do **rpa_suite**.
 
