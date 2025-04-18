@@ -1,5 +1,5 @@
 # Home Page
-- [Overview](https://github.com/CamiloCCarvalho/rpasuite/wiki)
+- **[Overview](https://github.com/CamiloCCarvalho/rpasuite/wiki)**
 
 
 # Quick Start
