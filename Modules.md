@@ -445,6 +445,135 @@ rpa.email.send_smtp(email_user='your@email.com',
                     display_message=True)
 
 ```
+<br>
+
+
+## File
+
+**File** é um Objeto dedicado a operações basicas com arquivos, como contagem, criação e exclusão. Porem com finalidades mais definidas para acelerar o desenvolvimento e facilitar tarefas simples.
+
+Abaixo todos métodos e argumentos disponiveis de **File**:
+
+Metodo ``flag_create``:
+
+- Função responsavel por criar um arquivo que serve como flag para indicar a execução do script, automação ou aplicação.
+  Por ``default`` o nome do arquivo é ``running.flag`` porem pode ser mudando via argumento, e o diretório onde é criado é a raiz onde esta sendo executado, podendo este também ser alterado via parametros.
+- Argumentos:
+
+  - ``name_file`` : ``str`` - Nome do arquivo desejado incluindo a extensão.
+  - ``path_to_create`` : ``str`` - Caminho do diretório onde deve ser criado o arquivo.
+  - ``display_message``: ``bool`` - Opção se deseja que exiba mensagens no terminal.
+
+<br>
+
+Metodo ``flag_delete``:
+
+- Função responsavel por deletar um arquivo que serve como flag para indicar a execução do script, automação ou aplicação.
+  Por ``default`` o nome do arquivo é ``running.flag`` porem pode ser mudando via argumento, e o diretório onde ira excluir é a raiz onde esta sendo executado, podendo este também ser alterado via parametros.
+- Argumentos:
+
+  - ``name_file`` : ``str`` - Nome do arquivo desejado incluindo a extensão.
+  - ``path_to_delete`` : ``str`` - Caminho do diretório onde deve ser excluido o arquivo.
+  - ``display_message``: ``bool`` - Opção se deseja que exiba mensagens no terminal.
+
+<br>
+
+Metodo ``count_files``:
+
+- Função responsavel por contar arquivos em um diretório, possivel especificar o diretório onde deseja contar e a extensão desejada, principal caracteristica é que ja percorreo as demais pastas internas se houver.
+  Por ``default`` o caminho onde busca pelo diretório é a raiz onde esta sendo executado ``'.'`` usando assim por padrão o caminho relativo, também é definido que busque por todas extensões. A contagem é retornada em um ``dict``.
+- Argumentos:
+
+  - ``dir_to_count`` : ``str`` - Caminho para o diretório desejado para fazer a contagem
+  - ``type_extension`` : ``str`` - Extensão que deseja realizar a contagem.
+  - ``display_message``: ``bool`` - Opção se deseja que exiba mensagens no terminal.
+
+<br>
+
+Metodo ``screen_shot``:
+
+- Função responsavel por registrar uma imagem do monitor utilizado, podendo passar diversos argumentos para parametrizar da melhor maneira que deseja, principal caracteristica é que cria tanto a pasta como o arquivo de maneira automatica se nenhum argumento for passado, registrando cada imagem com uso de data e horario para poder registrar multiplas imagens se necessario.
+  Por ``default`` o caminho onde cria o diretório é a raiz onde esta sendo executado e o nome do diretório é ``screenshots``, e o nome do arquivo é ``'screenshot_dd_mm_aaaa-hh-mm-ss.png'``.
+- Argumentos:
+
+  - ``file_name`` : ``str`` - Nome do arquivo, ``default`` sendo ``'screenshot'``.
+  - ``path_dir`` : ``str`` - Caminho para criar o diretório.
+  - ``save_with_date`` : ``bool`` - Se deseja a data no nome do arquivo, ``default`` sendo ``'True'``.
+  - ``delay`` : ``int`` - Atraso para geração de imagem, ``default`` sendo ``1``.
+  - ``use_default_path_and_name`` : ``bool`` - Se deseja usar nome e caminho padrão, por padrão ``True``.
+  - ``name_ss_dir`` : ``str`` - Nome desejado para o diretório caso não escolha manter o padrão.
+  - ``display_message``: ``bool`` - Opção se deseja que exiba mensagens no terminal.
+
+
+<br>
+
+> Se desejar importar ou instanciar de outra forma veja o guia na parte de "Componentes" ou "Formas de Uso".
+>
+> Também é possivel fazer o import da seguinte forma, para usar o Objeto isolado:
+>
+> `from rpa_suite.core import File`
+
+<br>
+
+Exemplo de uso ``flag_create``:
+
+```python
+# Importando a suite instanciada com todas funcionalidades
+from rpa_suite import rpa
+
+# Acessando a instancia de 'File' acessamos seu método para criar um arquivo de flag no diretório onde esta sendo executado este arquivo
+rpa.file.flag_create(name_file='running_my_bot.flag',
+                    display_message=True)
+
+
+>>> Flag file created.
+```
+
+Exemplo de uso ``flag_delete``:
+
+```python
+# Importando a suite instanciada com todas funcionalidades
+from rpa_suite import rpa
+
+# Acessando a instancia de 'File' acessamos seu método para deletar um arquivo de flag no diretório onde esta sendo executado este arquivo
+rpa.file.flag_delete(name_file='running_my_bot.flag',
+                    display_message=True)
+
+
+>>> Flag file deleted.
+```
+
+Exemplo de uso ``count_files``:
+
+```python
+# Importando a suite instanciada com todas funcionalidades
+from rpa_suite import rpa
+
+# Considere que existe a pasta 'docs' no mesmo nivel deste arquivo, com 3 arquivos dentro dela
+
+# Acessando a instancia de 'File' acessamos seu método para contar arquivos, caminho relativo passado em forma de lista caso queira contar varios diretórios
+result = rpa.file.count_files(['docs'], display_message=True)
+rpa.success_print(result)
+
+
+>>> Function: count_files counted 3 files.
+>>> {'success': True, 'qt': 3}
+```
+
+Exemplo de uso ``screen_shot``:
+
+```python
+# Importando a suite instanciada com todas funcionalidades
+from rpa_suite import rpa
+
+# !Important: Esta funcionalidade precisa das libs: pyautogui e pillow! (rpa_suite já as instala, porem verifique em caso de problemas)
+
+# Acessando a instancia de 'File' acessamos seu método para realizar screenshots com apenas uma linha.
+rpa.file.screen_shot()
+
+>>> Diretório:'C:\Users\You\your_project\here\screenshots' foi criado com sucesso.
+```
+
 
 <br>
 
