@@ -33,7 +33,7 @@ pip install rpa_suite
 
 
 # Usage Guide
-### Form 1:
+### Form 1: Using variable rpa (recommended)
 
 A variavel **rpa** esta disponivel já na importação do modulo com a maioria dos objetos instanciados.
 
@@ -54,7 +54,7 @@ rpa.log.log_start_run_debug(f'teste')
 >>> DD.MM.YY.HH:MM DEBUG    teste
 ```
 
-### Form 2:
+### Form 2: Using object Suite
 
 Também é possivel instanciar a Suite de ferramentas criando seu proprio objeto.
 
@@ -79,7 +79,7 @@ rpa.log.log_start_run_debug(f'teste')
 >>> DD.MM.YY.HH:MM DEBUG    teste
 ```
 
-### Form 3:
+### Form 3: Using variable suite
 
 Opcionalmente pode usar a variavel **suite** que possui as classes disponiveis.
 
@@ -100,7 +100,7 @@ my_logger.log_start_run_debug(f'teste')
 >>> DD.MM.YY.HH:MM DEBUG    teste
 ```
 
-### Form 4:
+### Form 4: Modular use
 
 Para usar isoladamente apenas um Submodulo, acesse ``core`` e faça a importação do modulo desejado.
 
