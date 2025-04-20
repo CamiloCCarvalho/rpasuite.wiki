@@ -123,3 +123,7 @@ my_logger.log_start_run_debug(f'teste')
 ```
 
 <br>
+
+**[Documentation](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules)**
+: Conheça todas funcionalidades de **rpa_suite**.
+
