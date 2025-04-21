@@ -18,3 +18,4 @@
   - ### [Directory](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#directory)
   - ### [Email](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#email)
   - ### [File](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#file)
+  - ### [Log](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#log)
