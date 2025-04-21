@@ -20,3 +20,4 @@
   - ### [File](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#file)
   - ### [Log](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#log)
   - ### [Regex](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#regex)
+  - ### [Validate](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#validate)
