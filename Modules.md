@@ -680,6 +680,61 @@ rpa.log.log_debug(f'Executando tarefa exemplo 5 com debug')
 
 <br>
 
+## Regex
+
+**Regex** é um Objeto dedicado para uso de regex, contamos com um método convencional para buscar uma substring em uma string. Posteriormente vamos adicionar funcionalidades para tornar este módulo mais interessante e utilizavel em mais casos.
+
+Principais destaques: 
+  - Facilidade de realizar busca de uma string dentro de outra string de maneira mais rapida que o convencional com uso de re.
+  - Tem uso mais amplo que o padrão do python com ``__contains__`` pois já devolve um valor boleano com a possibilidade de mudar o estado de busca com uso de case sensitive como False. 
+
+Abaixo todos métodos e argumentos disponiveis de **Regex**:
+
+Metodo ``check_pattern_in_text``:
+
+- Função responsavel por realizar a busca de uma string em outra string, capacidade de ser ou não case sensitive sem uso de blocos ``if`` e sem a necessidade de fazer Upper ou Lower no conteudo original.
+
+
+- Argumentos:
+
+  - ``origin_text`` : ``str`` - Conteudo de texto para a busca, deve ser uma string.
+  - ``pattern_to_search`` : ``str`` - Padrão desejado para a busca.
+  - ``case_sensitive`` : ``bool`` - Opção que indica se deve ser uma busca case sensitive.
+  - ``display_message``: ``bool`` - Opção se deseja que exiba mensagens no terminal.
+
+
+<br>
+
+> Se desejar importar ou instanciar de outra forma veja o guia na parte de "Componentes" ou "Formas de Uso".
+>
+> Também é possivel fazer o import da seguinte forma, para usar o Objeto isolado:
+>
+> `from rpa_suite.core import Regex`
+
+
+<br>
+
+Exemplo de uso ``check_pattern_in_text``:
+
+```python
+# Importando a suite instanciada com todas funcionalidades
+from rpa_suite import rpa
+
+# Acessando a instancia de 'Regex' acessamos seu método que busca padrões em um texto, com opção de ser case sensitive e exibir mensagem retornando um valor booleano
+result: bool = rpa.regex.check_pattern_in_text(origin_text= 'This is a simple text with a pattern to search: Hello, World!',
+                                pattern_to_search= 'hello, world',
+                                case_sensitive= False,
+                                display_message= True)
+
+if result:
+    rpa.success_print('found!')
+
+
+>>> Pattern found successfully!
+>>> found!
+```
+
+<br>
 
 ## Pendentes:
 - Modulos (pré instanciados):
