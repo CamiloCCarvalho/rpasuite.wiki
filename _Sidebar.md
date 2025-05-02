@@ -21,3 +21,5 @@
   - ### [Log](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#log)
   - ### [Regex](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#regex)
   - ### [Validate](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#validate)
+  - ### [Asyn](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#asyn)
+  - ### [Parallel](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#parallel)
