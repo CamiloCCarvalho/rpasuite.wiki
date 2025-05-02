@@ -845,6 +845,8 @@ Principais características:
 - Eliminação da necessidade de criar manualmente funções assíncronas para chamadas de métodos existentes
 - Gerenciamento eficiente de tarefas assíncronas, otimizando o desenvolvimento de scripts e automações
 
+<br>
+
 Saiba mais sobre programação assíncrona em: *[Programação Assíncrona em Python](https://pythonacademy.com.br/blog/programacao-assincrona-no-python)*
 
 
@@ -854,9 +856,9 @@ Saiba mais sobre programação assíncrona em: *[Programação Assíncrona em Py
 > *[&gt; Introdução a concorrência e paralelismo](https://medium.com/nerd-for-tech/concurrency-and-parallelism-in-python-a-brief-introduction-9fd19b8c6433)*
 > *[&gt; Aprenda sobre concorrência e paralelismo em Python](https://medium.com/nerd-for-tech/concurrency-and-parallelism-in-python-a-brief-introduction-9fd19b8c6433)*
 
+<br>
 
-
-Abaixo todos métodos e argumentos disponiveis de **Asyn**:
+Abaixo todos métodos e argumentos disponíveis de **Asyn**:
 
 Método ``run``:
 
@@ -975,7 +977,10 @@ Principais características:
 - Código limpo e direto, reduzindo a verbosidade típica de implementações de paralelismo
 - Abstração eficiente dos mecanismos de execução paralela, facilitando o desenvolvimento de aplicações concorrentes
 
+<br>
+
 Saiba mais sobre programação com paralelismo em: *[Paralelismo em Python (threads vs processos)](https://community.revelo.com.br/o-paralelismo-no-python-threads-vs-processos-parte-1/)*
+
 
 
 > **⚠️ Importante:**
@@ -984,9 +989,9 @@ Saiba mais sobre programação com paralelismo em: *[Paralelismo em Python (thre
 > *[&gt; Introdução a concorrência e paralelismo](https://medium.com/nerd-for-tech/concurrency-and-parallelism-in-python-a-brief-introduction-9fd19b8c6433)*
 > *[&gt; Aprenda sobre concorrência e paralelismo em Python](https://medium.com/nerd-for-tech/concurrency-and-parallelism-in-python-a-brief-introduction-9fd19b8c6433)*
 
+<br>
 
-
-Abaixo todos métodos e argumentos disponiveis de **ParallelRunner**:
+Abaixo todos métodos e argumentos disponíveis de **ParallelRunner**:
 
 Método ``run``:
 
@@ -1094,19 +1099,17 @@ if __name__ == '__main__':
 <br>
 
 
-## Pendentes:
+# ***WIP***
 
-  Modulos (deve instanciar no momento do uso):
-  - Asyncrun
-  - Parallel
-  - Browser
+-  Documentação e ajustes
+    - Módulo Browser
 
-  Estamos desenvolvendo:
-  - Módulo de OCR.
-  - Módulo de Visão Computacional (Bot Desktop)
-  - Módulo para leitura e escrita de tabelas (Excel/csv/odf)
-  - Módulo para registro de log e histórico com Database
+<br>
 
-## ***Other modules guide comming soon!***
+- Novos módulos previstos
+  -  OCR
+  -  CV (Computer Vision)
+  -  Tables Excel (write/update)
+  -  Logs History with Database
 
 <br>
