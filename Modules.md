@@ -835,6 +835,265 @@ rpa.success_print(result)
 
 <br>
 
+## Asyn
+
+**Asyn**: Um módulo projetado para simplificar a execução e gerenciamento de funções **assíncronas** em scripts de automação, utilizando o objeto **AsyncRunner**.
+
+Principais características:
+
+- Implementação simplificada de chamadas assíncronas, permitindo código mais limpo e direto
+- Eliminação da necessidade de criar manualmente funções assíncronas para chamadas de métodos existentes
+- Gerenciamento eficiente de tarefas assíncronas, otimizando o desenvolvimento de scripts e automações
+
+Saiba mais sobre programação assíncrona em: *[Programação Assíncrona em Python](https://pythonacademy.com.br/blog/programacao-assincrona-no-python)*
+
+
+> **⚠️ Importante:**
+> *A execução de funções de forma assíncrona requer atenção cuidadosa para evitar problemas no código. É fundamental compreender as nuances entre Concorrência, Paralelismo e Assincronicidade.*
+> *Sugestões de estudo aprofundado:*
+> *[&gt; Introdução a concorrência e paralelismo](https://medium.com/nerd-for-tech/concurrency-and-parallelism-in-python-a-brief-introduction-9fd19b8c6433)*
+> *[&gt; Aprenda sobre concorrência e paralelismo em Python](https://medium.com/nerd-for-tech/concurrency-and-parallelism-in-python-a-brief-introduction-9fd19b8c6433)*
+
+
+
+Abaixo todos métodos e argumentos disponiveis de **Asyn**:
+
+Método ``run``:
+
+- Função responsavel por iniciar a execução de uma função em assincronicidade.
+- Argumentos:
+
+  - ``function`` : ``Callable[..., T]`` - O primeiro argumento deve ser sua função ou ``chamavel``.
+  - ``*args``: ``Any`` - Argumentos posicionais da sua função ou chamavel.
+  - ``*kwargs``: ``Any`` - Argumentos nomeados da sua função ou chamavel.
+
+Método ``is_running``:
+
+- Função responsavel por consultar a função que esta rodando de forma Assincrona para saber se já finalizou sua execução.
+- Argumentos:
+
+  - Nenhum argumento é passado pelo usuario para este método.
+  - ``return`` : ``bool`` - Retorna ``False`` quando a função executada em assincronicidade já foi finalizada, ``True`` caso contrario.
+
+Método ``get_result``:
+
+- Função responsavel por recuperar o resultado (retorno) da função que foi executada de forma assincrona. Observe que get_result devolver um dicionario dentro de outro dicionario, o externo com as informações de assincronicidade que foi criada, e sua chave result com outro dicionario contendo o resultado (retorno) da execução da função.
+- Argumentos:
+
+  - ``timeout`` : ``Optional[float]`` - Opcionalmente pode ser passado o tempo limite para consultar e aguardar o resultado.
+  - ``return`` : ``Dict[str, Any]`` - Retorna um dicionario contendo informações da assincronicidade, e uma de suas chaves devolve um dicionario com resultado da execução.
+
+Método ``cancel``:
+
+- Função responsavel por cancelar a execução em andamento da função que esta rodando de forma assincrona, este método valida primeiramente se realmente esta em execução para finalizar.
+- Argumentos:
+
+  - Nenhum argumento é passado pelo usuario para este método.
+
+<br>
+
+> Se desejar importar ou instanciar de outra forma veja o guia na parte de "Componentes" ou "Formas de Uso".
+>
+> Também é possivel fazer o import da seguinte forma, para usar o Objeto isolado:
+>
+> `from rpa_suite.core import AsyncRunner`
+
+<br>
+
+Exemplo de uso ``Asyn``:
+
+```python
+# Importando a suite instanciada, e também a classe para Tipar nosso objeto e facilitar a chamada dos métodos
+from rpa_suite import rpa
+from rpa_suite.core import AsyncRunner
+from time import sleep
+
+
+# Função que deve ser executada de forma assíncrona simulando uma tarefa demorada
+def somar(a, b):
+  
+    print(f'Iniciando função de calculo')
+    sleep(4)
+    print(f'finalizando função de calculo')
+    return a + b
+
+
+
+
+# Função principal do seu script ou automação
+def main():
+  
+    """Fluxo principal da automação"""
+  
+
+    print(f'Simulando 1 tarefa qualquer')
+    sleep(3)
+
+    # Opcionalmente você pode instanciar o objeto a partir da classe
+    #runner: AsyncRunner = AsyncRunner()
+
+    # Instanciando o objeto de execução assíncrona
+    runner: AsyncRunner = rpa.Asyn()
+  
+    # Executando a função somar de forma assíncrona
+    runner.run(somar, 10, 30)
+
+    # Simulando outra tarefa enquanto a função somar ainda está em execução
+    print(f'executando tarefa 2 enquanto somar ainda esta rodando em paralelo')
+  
+    # Aguardar 6 segundos para simular outra tarefa, caso esta seja rapida, é importante chamar sempre o método is_running() para verificar se a função em assincronissidade ainda está em execução.
+    sleep(6)
+  
+    # Iniciamos a variável que irá armazenar o resultado da função somar
+    result_soma = None
+  
+    # Verificamos se a função ainda está em execução, caso não esteja, chamamos o método get_result() para obter o resultado da função somar.
+    if not runner.is_running():
+        respons = runner.get_result(30)
+        if respons['success']:
+            result_soma = respons['result']
+  
+    print(f'Resultado obtido: {result_soma}')  
+
+
+
+if __name__ == '__main__':
+    main()
+
+```
+
+<br>
+
+## Parallel
+
+**Parallel**: Um módulo projetado para simplificar a execução e gerenciamento de funções em **paralelo** em scripts de automação,utilizando o objeto **ParallelRunner**.
+
+Principais características:
+
+- Implementação simplificada de execução paralela, eliminando a complexidade de gerenciamento manual de processos
+- Métodos intuitivos para criação, execução e monitoramento de tarefas paralelas
+- Código limpo e direto, reduzindo a verbosidade típica de implementações de paralelismo
+- Abstração eficiente dos mecanismos de execução paralela, facilitando o desenvolvimento de aplicações concorrentes
+
+Saiba mais sobre programação com paralelismo em: *[Paralelismo em Python (threads vs processos)](https://community.revelo.com.br/o-paralelismo-no-python-threads-vs-processos-parte-1/)*
+
+
+> **⚠️ Importante:**
+> *A execução de funções de forma assíncrona requer atenção cuidadosa para evitar problemas no código. É fundamental compreender as nuances entre Concorrência, Paralelismo e Assincronicidade.*
+> *Sugestões de estudo aprofundado:*
+> *[&gt; Introdução a concorrência e paralelismo](https://medium.com/nerd-for-tech/concurrency-and-parallelism-in-python-a-brief-introduction-9fd19b8c6433)*
+> *[&gt; Aprenda sobre concorrência e paralelismo em Python](https://medium.com/nerd-for-tech/concurrency-and-parallelism-in-python-a-brief-introduction-9fd19b8c6433)*
+
+
+
+Abaixo todos métodos e argumentos disponiveis de **ParallelRunner**:
+
+Método ``run``:
+
+- Função responsavel por iniciar a execução de uma função em **Paralelo**.
+- Argumentos:
+
+  - ``function`` : ``Callable[..., T]`` - O primeiro argumento deve ser sua função ou ``chamavel``.
+  - ``*args``: ``Any`` - Argumentos posicionais da sua função ou chamavel.
+  - ``*kwargs``: ``Any`` - Argumentos nomeados da sua função ou chamavel.
+
+Método ``is_running``:
+
+- Função responsavel por consultar a função que esta rodando de forma paralela para saber se já finalizou sua execução.
+- Argumentos:
+
+  - Nenhum argumento é passado pelo usuario para este método.
+  - ``return`` : ``bool`` - Retorna ``False`` quando a função executada em paralelismo já foi finalizada, ``True`` caso contrario.
+
+Método ``get_result``:
+
+- Função responsavel por recuperar o resultado (retorno) da função que foi executada de forma paralela. Observe que get_result devolver um dicionario dentro de outro dicionario, o externo com as informações de paralelismo que foi criada, e sua chave result com outro dicionario contendo o resultado (retorno) da execução da função.
+- Argumentos:
+
+  - ``timeout`` : ``Optional[float]`` - Opcionalmente pode ser passado o tempo limite para consultar e aguardar o resultado.
+  - ``return`` : ``Dict[str, Any]`` - Retorna um dicionario contendo informações da paralelismo, e uma de suas chaves devolve um dicionario com resultado da execução.
+
+Método ``cancel``:
+
+- Função responsavel por cancelar a execução em andamento da função que esta rodando de forma paralela, este método valida primeiramente se realmente esta em execução para finalizar.
+- Argumentos:
+
+  - Nenhum argumento é passado pelo usuario para este método.
+
+<br>
+
+> Se desejar importar ou instanciar de outra forma veja o guia na parte de "Componentes" ou "Formas de Uso".
+>
+> Também é possivel fazer o import da seguinte forma, para usar o Objeto isolado:
+>
+> `from rpa_suite.core import ParallelRunner`
+
+<br>
+
+Exemplo de uso ``Parallel``:
+
+```python
+# Importando a suite instanciada, e também a classe para demonstrar que pode ser feito de duas formas diferentes
+from rpa_suite import rpa
+from rpa_suite.core import ParallelRunner
+import time
+
+# Função que deve ser executada de forma assíncrona simulando uma tarefa demorada
+def somar(a, b):
+  
+    print(f'Iniciando função soma')
+    time.sleep(4)
+    print(f'finalizando função soma')
+    return a + b
+
+
+
+
+# Função principal do seu script ou automação
+def main():
+  
+    """Fluxo principal da automação"""
+  
+    print(f'realizando tarefa 1')
+    time.sleep(3)
+  
+    # Opcionalmente você pode instanciar o objeto a partir da classe
+    #runner: ParallelRunner = ParallelRunner()
+
+    # Instanciando o runner para execução em paralelo a partir do objeto da suite
+    runner: ParallelRunner = rpa.Parallel()
+  
+    # Chamada da função principal 'run' que ira disparar a sua função de forma paralela
+    runner.run(somar, 10, 30)
+
+    # apenas um exemplo para emular uma tarefa em sequencia
+    print(f'executando tarefa 2 enquanto somar ainda esta rodando em paralelo')
+  
+    # Aguardar 6 segundos para simular outra tarefa, caso esta seja rapida, é importante chamar sempre o método is_running() para verificar se a função em paralelo ainda está em execução.
+    time.sleep(6)
+  
+    # Iniciamos a variável que irá armazenar o resultado da função somar
+    result_soma = None
+
+    # Verificamos se a função ainda está em execução, caso não esteja, chamamos o método get_result() para obter o resultado da função somar.
+    if not runner.is_running():
+        respons = runner.get_result(30)
+        if respons['success']:
+            result_soma = respons['result']
+  
+
+    print(f'Resultado obtido: {result_soma}')  
+
+
+
+if __name__ == '__main__':
+    main()
+
+```
+
+<br>
+
+
 ## Pendentes:
 
   Modulos (deve instanciar no momento do uso):
