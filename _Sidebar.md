@@ -23,5 +23,4 @@
   - ### [Validate](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#validate)
   - ### [Asyn](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#asyn)
   - ### [Parallel](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#parallel)
-
-## _**[Work in Progress](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#WIP)**_
+  - ### [Database](https://github.com/CamiloCCarvalho/rpasuite/wiki/Modules#database)
